@@ -115,3 +115,6 @@ Designed a secure authentication flow with token lifecycle management.
 > "Build systems that don't just work — but perform reliably under real-world constraints."
 
 ---
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=ShivamSp777&label=Profile%20Views&color=0A84FF&style=flat" alt="Profile Views" />
+</p>
